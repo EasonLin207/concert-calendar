@@ -172,25 +172,8 @@ function init() {
   }
 
   function renderChips() {
-    const cities = [...new Set(state.concerts.map((c) => c.city).filter(Boolean))];
-    $("cityChips").innerHTML =
-      `<button class="chip${state.city ? "" : " active"}" data-city="">全部</button>` +
-      cities.map((city) =>
-        `<button class="chip${state.city === city ? " active" : ""}" data-city="${esc(city)}">${esc(city)}</button>`).join("");
-    const months = [...new Set(state.concerts.map((c) => c.date.slice(0, 7)))].sort();
-    $("monthChips").innerHTML =
-      `<button class="chip${state.month ? "" : " active"}" data-month="">全部月份</button>` +
-      months.map((mo) =>
-        `<button class="chip${state.month === mo ? " active" : ""}" data-month="${mo}">${Number(mo.slice(5))} 月</button>`).join("");
-    $("cityChips").querySelectorAll("button").forEach((b) =>
-      b.onclick = () => { state.city = b.dataset.city; renderAll(); });
-    $("monthChips").querySelectorAll("button").forEach((b) =>
-      b.onclick = () => { state.month = b.dataset.month; renderAll(); });
-  }
-
-  function renderList() {
     const items = filterConcerts(state.concerts, {
-      query: $("search").value, city: state.city, month: state.month,
+      query: $("search").value,
       date: state.view === "calendar" ? state.date : "",
     });
     $("concertList").innerHTML = items.map((c) => concertCard(c, todayStr)).join("");
