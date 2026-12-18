@@ -1,0 +1,79 @@
+:root{
+  --bg:#0a0a0a; --panel:#161616; --panel2:#1f1f1f; --line:#333;
+  --text:#f5f5f5; --muted:#a8a8a8; --chip:#262626;
+  --solid-bg:#f5f5f5; --solid-text:#0a0a0a;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#fafafa; --panel:#fff; --panel2:#f0f0f0; --line:#ddd;
+    --text:#111; --muted:#666; --chip:#eee; --solid-bg:#111; --solid-text:#fff; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  max-width:880px;margin-inline:auto;padding:20px 16px 48px}
+.hero{padding:8px 4px 4px}
+.eyebrow{color:var(--muted);margin:0 0 6px;font-size:14px;letter-spacing:.08em}
+.countdown .artist{font-size:44px;font-weight:800;line-height:1.1}
+.countdown .when{font-size:20px;font-weight:700;margin-top:6px}
+.countdown .detail{color:var(--muted);margin-top:4px;font-size:14px}
+.data-status{color:var(--muted);font-size:13px;margin:10px 0 0}
+.tabs{display:flex;background:var(--panel2);border-radius:999px;padding:4px;margin:18px 0}
+.tab{flex:1;border:0;background:transparent;color:var(--muted);font-size:16px;
+  font-weight:700;padding:12px;border-radius:999px;cursor:pointer}
+.tab.active{background:var(--solid-bg);color:var(--solid-text)}
+.controls{display:flex;gap:10px;flex-wrap:wrap}
+.controls input{flex:1;min-width:200px;background:var(--panel);color:var(--text);
+  border:1px solid var(--line);border-radius:999px;padding:12px 18px;font-size:15px}
+.view-toggle{display:flex;background:var(--panel2);border-radius:999px;padding:3px}
+.toggle{border:0;background:transparent;color:var(--muted);padding:8px 16px;
+  border-radius:999px;cursor:pointer;font-size:14px;font-weight:700}
+.toggle.active{background:var(--solid-bg);color:var(--solid-text)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--text);
+  border-radius:999px;padding:7px 16px;cursor:pointer;font-size:14px}
+.chip.active{background:var(--solid-bg);color:var(--solid-text);border-color:var(--solid-bg);font-weight:700}
+.list{display:grid;gap:12px;margin-top:18px}
+.card{display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);
+  border-radius:18px;padding:16px;text-decoration:none;color:var(--text)}
+.card:hover{border-color:var(--muted)}
+.datebox{text-align:center;min-width:64px;background:var(--panel2);border-radius:14px;
+  padding:10px 4px;align-self:flex-start}
+.datebox .m{font-size:13px;color:var(--muted)}
+.datebox .d{font-size:30px;font-weight:800;line-height:1.15}
+.datebox .rel{font-size:12px;color:var(--muted)}
+.card .body{flex:1;min-width:0}
+.card .artist{font-size:20px;font-weight:800}
+.card .title{color:var(--muted);font-size:14px;margin-top:2px}
+.card .meta{font-size:14px;margin-top:8px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.badge{background:var(--chip);border:1px solid var(--line);border-radius:999px;
+  padding:4px 12px;font-size:13px}
+.badge.ticket{background:var(--solid-bg);color:var(--solid-text);font-weight:700;border-color:var(--solid-bg)}
+.empty{color:var(--muted);text-align:center;padding:32px 0}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.cal-head h2{margin:0;font-size:22px}
+.cal-head button{background:var(--panel2);color:var(--text);border:1px solid var(--line);
+  width:40px;height:40px;border-radius:50%;font-size:20px;cursor:pointer}
+.cal-legend{color:var(--muted);font-size:13px}
+.tag{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:700}
+.tag.show{background:var(--solid-bg);color:var(--solid-text)}
+.tag.sale{border:1.5px dashed var(--muted);color:var(--text)}
+.cal-week,.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal-week span{text-align:center;color:var(--muted);font-size:13px;padding:4px 0}
+.day{min-height:86px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:6px;text-align:left;color:var(--text);cursor:pointer;
+  display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.day.other{opacity:.35}
+.day.today{outline:2px solid var(--text)}
+.day.selected{background:var(--panel2);outline:2px solid var(--muted)}
+.day .num{font-size:13px;font-weight:700}
+.day .tag{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.day .more{font-size:11px;color:var(--muted)}
+.day-title{margin:20px 0 0;font-size:18px}
+footer{color:var(--muted);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:560px){
+  .countdown .artist{font-size:34px}
+  .day{min-height:70px;padding:4px}
+  .day .tag{font-size:10px;padding:1px 4px}
+  .datebox{min-width:54px}
+}

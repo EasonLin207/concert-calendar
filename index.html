@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>演唱會日曆｜台灣近期演唱會與快閃店</title>
+<meta name="description" content="台灣近期演唱會日曆：演出日與開賣日標註歌手名字，點場次前往購票，另有快閃店消息。">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">台灣近期演唱會</p>
+  <div id="countdown" class="countdown" aria-live="polite"></div>
+  <p id="dataStatus" class="data-status"></p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button id="tabConcerts" class="tab active" role="tab" aria-selected="true">近期演唱會</button>
+  <button id="tabPopups" class="tab" role="tab" aria-selected="false">快閃店</button>
+</nav>
+
+<main>
+  <section id="concertSection">
+    <div class="controls">
+      <input id="search" type="search" placeholder="搜尋歌手、場館、城市…" aria-label="搜尋歌手、場館、城市">
+      <div class="view-toggle" role="group" aria-label="檢視方式">
+        <button id="viewList" class="toggle active">☰ 列表</button>
+        <button id="viewCalendar" class="toggle">📅 日曆</button>
+      </div>
+    </div>
+    <div id="cityChips" class="chips" aria-label="依城市篩選"></div>
+    <div id="monthChips" class="chips" aria-label="依月份篩選"></div>
+
+    <div id="calendarWrap" hidden>
+      <div class="cal-head">
+        <button id="calPrev" aria-label="上個月">‹</button>
+        <h2 id="calTitle"></h2>
+        <button id="calNext" aria-label="下個月">›</button>
+      </div>
+      <p class="cal-legend"><span class="tag show">歌手</span> 演出日　<span class="tag sale">🎫 歌手</span> 開賣日　點日期看當天場次</p>
+      <div class="cal-week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+      <div id="calendar" class="calendar"></div>
+      <h3 id="dayTitle" class="day-title"></h3>
+    </div>
+
+    <div id="concertList" class="list"></div>
+    <p id="concertEmpty" class="empty" hidden>沒有符合的場次，換個關鍵字或篩選試試。</p>
+  </section>
+
+  <section id="popupSection" hidden>
+    <div class="controls">
+      <input id="popupSearch" type="search" placeholder="搜尋快閃店、城市、地點…" aria-label="搜尋快閃店">
+    </div>
+    <div id="popupList" class="list"></div>
+    <p id="popupEmpty" class="empty" hidden>沒有符合的快閃店。</p>
+  </section>
+</main>
+
+<footer>
+  <p>資料整理自公開來源（商周、TVBS 等），場次、票價與開賣時間以售票平台公告為準。</p>
+  <p id="footerStatus"></p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
