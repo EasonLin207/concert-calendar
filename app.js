@@ -171,7 +171,7 @@ function init() {
       <div class="detail">${c.saleAt.slice(5).replace("-", "/")} 開賣・演出 ${c.date.slice(5).replace("-", "/")}・${esc(c.venue || "")}・${esc(c.platform || "")}</div>`;
   }
 
-  function renderChips() {
+  function renderList() {
     const items = filterConcerts(state.concerts, {
       query: $("search").value,
       date: state.view === "calendar" ? state.date : "",
@@ -217,7 +217,6 @@ function init() {
   }
 
   function renderAll() {
-    renderChips();
     $("calendarWrap").hidden = state.view !== "calendar";
     if (state.view === "calendar") renderCalendar();
     renderList();
