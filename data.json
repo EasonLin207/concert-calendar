@@ -1,19 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "田馥甄",
-      "city": "台北",
-      "date": "2026-12-18",
-      "platform": "Ticket Plus遠大售票系統",
-      "priceText": "NT$5200 / 4800 / 4200 / 3800 / 3200 / 2800 / 1800 / 800",
-      "saleAt": "2026-10-18 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "19:30",
-      "ticketUrl": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
-      "title": "田馥甄「要去什麼地方」巡迴演唱會",
-      "venue": "台北小巨蛋"
-    },
-    {
       "artist": "Atarayo",
       "city": "台北",
       "date": "2026-12-19",
@@ -1771,10 +1758,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-18T07:12:38.373Z",
-    "note": "2026-12-18 擴大來源整理：商周/TVBS/NOWnews 等新聞、售票平台（拓元/KKTIX/遠大/ibon/寬宏/年代/iNDIEVOX）、主辦與場館頁、社群媒體公開貼文（Instagram/Facebook/Threads）。社群與部分售票平台需登入或擋機器人，由定期 AI 重新整理補入，非即時抓取。Maroon 5 高雄場已取消，未收錄。",
+    "lastCheckedAt": "2026-12-19T06:54:22.919Z",
+    "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "92c40d584a3a2cc1463148923f2ad79a40ac9f2c86269dfbf95d1fe3bc2fea81"
+    "sourceHash": "deb98032af4060c971fb10fc7205c8a1b51fa4e846ff7a300b9684b21fac94fe"
   },
   "popups": [
     {
