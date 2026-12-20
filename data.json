@@ -1,84 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "Atarayo",
-      "city": "台北",
-      "date": "2026-12-19",
-      "platform": "KKTIX",
-      "priceText": null,
-      "saleAt": "2026-09-05 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://binliveco.kktix.cc/events/sbgr01",
-      "title": "Atarayo「夕立が去ったその後で」in TAIPEI",
-      "venue": "台北流行音樂中心表演廳"
-    },
-    {
-      "artist": "T.O.P",
-      "city": "高雄",
-      "date": "2026-12-19",
-      "platform": "拓元售票系統",
-      "priceText": null,
-      "saleAt": "2026-10-04 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "18:00",
-      "ticketUrl": "https://tixcraft.com/activity/detail/26_topkh",
-      "title": "T.O.P「PRE-STUDIO 2026」",
-      "venue": "高雄巨蛋"
-    },
-    {
-      "artist": "澀谷昴",
-      "city": "台北",
-      "date": "2026-12-19",
-      "platform": "KKTIX",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://billboardlivetaipeitw.kktix.cc/events/44fc50e6",
-      "title": "澀谷昴演唱會",
-      "venue": "Billboard Live TAIPEI"
-    },
-    {
-      "artist": "田馥甄",
-      "city": "台北",
-      "date": "2026-12-19",
-      "platform": "Ticket Plus遠大售票系統",
-      "priceText": "NT$5200 / 4800 / 4200 / 3800 / 3200 / 2800 / 1800 / 800",
-      "saleAt": "2026-10-18 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "18:30",
-      "ticketUrl": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
-      "title": "田馥甄「要去什麼地方」巡迴演唱會",
-      "venue": "台北小巨蛋"
-    },
-    {
-      "artist": "美秀集團",
-      "city": "台北",
-      "date": "2026-12-19",
-      "platform": "iNDIEVOX",
-      "priceText": null,
-      "saleAt": "2026-07-19 13:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://www.indievox.com/activity/detail/26_iv04280c7",
-      "title": "美秀集團《等無》巡迴演唱會",
-      "venue": "Legacy TERA"
-    },
-    {
-      "artist": "都敬秀（D.O.）",
-      "city": "高雄",
-      "date": "2026-12-19",
-      "platform": "ibon",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://ticket.ibon.com.tw/ActivityInfo/Details/39978",
-      "title": "都敬秀演唱會",
-      "venue": "高雄流行音樂中心海音館"
-    },
-    {
       "artist": "NTX",
       "city": "台北",
       "date": "2026-12-20",
@@ -1758,10 +1680,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-19T06:54:22.919Z",
+    "lastCheckedAt": "2026-12-20T07:01:58.664Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "deb98032af4060c971fb10fc7205c8a1b51fa4e846ff7a300b9684b21fac94fe"
+    "sourceHash": "39718ab30472d6d2a7fc3da761e784b7b16756b4101393b5c7b1bdd9bb4a3ce0"
   },
   "popups": [
     {
