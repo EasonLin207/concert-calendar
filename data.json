@@ -1,84 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "NTX",
-      "city": "台北",
-      "date": "2026-12-20",
-      "platform": "KKTIX",
-      "priceText": "VIP NT$3,480 / GA NT$2,480 / 身障席 NT$1,740",
-      "saleAt": "2026-12-11 12:00",
-      "sourceUrl": "https://www.wekengo.tw/event/Aqi1s1/2026ntxasiatourfanconcertintaipei",
-      "startTime": "13:00",
-      "ticketUrl": "https://lingchenpai.kktix.cc/events/21eb5bdd",
-      "title": "2026 NTX ASIA TOUR 台北粉絲演唱會",
-      "venue": "花漾展演空間"
-    },
-    {
-      "artist": "澀谷昴",
-      "city": "台北",
-      "date": "2026-12-20",
-      "platform": "KKTIX",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://billboardlivetaipeitw.kktix.cc/events/44fc50e6",
-      "title": "澀谷昴演唱會",
-      "venue": "Billboard Live TAIPEI"
-    },
-    {
-      "artist": "田馥甄",
-      "city": "台北",
-      "date": "2026-12-20",
-      "platform": "Ticket Plus遠大售票系統",
-      "priceText": "NT$5200 / 4800 / 4200 / 3800 / 3200 / 2800 / 1800 / 800",
-      "saleAt": "2026-10-18 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "18:30",
-      "ticketUrl": "https://ticketplus.com.tw/activity/afaf206f48c75998345655952851c853",
-      "title": "田馥甄「要去什麼地方」巡迴演唱會",
-      "venue": "台北小巨蛋"
-    },
-    {
-      "artist": "美秀集團",
-      "city": "台北",
-      "date": "2026-12-20",
-      "platform": "iNDIEVOX",
-      "priceText": null,
-      "saleAt": "2026-07-19 13:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://www.indievox.com/activity/detail/26_iv04280c7",
-      "title": "美秀集團《等無》巡迴演唱會",
-      "venue": "Legacy TERA"
-    },
-    {
-      "artist": "臉紅的思春期（BOL4）",
-      "city": "台北",
-      "date": "2026-12-20",
-      "platform": "ibon",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": null,
-      "title": "臉紅的思春期（BOL4）演唱會",
-      "venue": "台大綜合體育館"
-    },
-    {
-      "artist": "都敬秀（D.O.）",
-      "city": "高雄",
-      "date": "2026-12-20",
-      "platform": "ibon",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://ticket.ibon.com.tw/ActivityInfo/Details/39978",
-      "title": "都敬秀演唱會",
-      "venue": "高雄流行音樂中心海音館"
-    },
-    {
       "artist": "藝聲",
       "city": "桃園",
       "date": "2026-12-25",
@@ -1680,10 +1602,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-20T07:01:58.664Z",
+    "lastCheckedAt": "2026-12-21T07:49:06.591Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "39718ab30472d6d2a7fc3da761e784b7b16756b4101393b5c7b1bdd9bb4a3ce0"
+    "sourceHash": "b28f7b9e31d0b95c61147b6f2df5b927febb2f73520bcdbe5995d7c26298893f"
   },
   "popups": [
     {
