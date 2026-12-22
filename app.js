@@ -332,7 +332,7 @@ if (typeof document !== "undefined") {
   function shiftPanelDay(n) {
     const d = new Date(panelDate + "T00:00:00");
     d.setDate(d.getDate() + n);
-    const ds = fmtDate(d);
+    const ds = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     const btn = document.querySelector(`#calendar button[data-date="${ds}"]`);
     if (btn) btn.click(); else { panelDate = ds; renderDayPanel(); }
   }
@@ -344,9 +344,8 @@ if (typeof document !== "undefined") {
     if (e.key === "Escape" && panelEl("dayPanel").classList.contains("open")) closeDayPanel();
   });
   document.addEventListener("click", (e) => {
-    const btn = e.target.closest("#calendar button[data-date]");
-    if (btn) openDayPanel(btn.dataset.date);
-  });
+    const btn = e.target.closest("button[data-date]");
+    if (btn) openDayPanel(btn.dataset.date); }, true);
   loadData().then(({ data }) => {
     panelData = { concerts: data.concerts || [], popups: data.popups || [] };
     if (panelDate) renderDayPanel();
