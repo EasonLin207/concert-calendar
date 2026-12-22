@@ -63,7 +63,7 @@ export function dayLabels(concerts, dateStr) {
       sales.push(c.artist);
     }
   }
-  return { shows, sales };
+  const events = []; for (const c of concerts || []) for (const ev of c.ticketEvents || []) if (ev.date === dateStr && !events.some((e) => e.label === ev.label && e.artist === c.artist)) events.push({ label: ev.label, artist: c.artist }); return { shows, sales, events }; 
 }
 
 export function nextSale(concerts, now = new Date()) {
@@ -109,7 +109,7 @@ function concertCard(c, todayStr) {
       <div class="meta">📍 ${esc(c.city || "")}・${esc(c.venue || "")}${c.startTime ? `・${esc(c.startTime)} 開演` : ""}</div>
       <div class="badges">${sale}
         ${c.priceText ? `<span class="badge">${esc(c.priceText)}</span>` : ""}
-        ${c.platform ? `<span class="badge">${esc(c.platform)}</span>` : ""}
+        ${c.platform ? `<span class="badge">${esc(c.platform)}</span>` : ""}${c.saleNote ? `<div class="sale-note">${esc(c.saleNote)}</div>` : ""}
         ${link ? `<span class="badge ticket">${esc(link.label)}</span>` : ""}
       </div>
     </div>`;
@@ -141,11 +141,11 @@ function popupCard(p, todayStr) {
 
 async function loadData() {
   try {
-    const r = await fetch("/api/concerts");
+    const r = await fetch("/api/concerts?v=20261222");
     if (r.ok) return { data: await r.json(), via: "api" };
     throw new Error(String(r.status));
   } catch {
-    const r = await fetch("./data.json");
+    const r = await fetch("./data.json?v=20261222");
     return { data: await r.json(), via: "seed" };
   }
 }
@@ -193,12 +193,12 @@ function init() {
     for (let i = 0; i < 42; i++) {
       const day = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
       const ds = fmtDate(day);
-      const { shows, sales } = dayLabels(state.concerts, ds);
+      const { shows, sales, events } = dayLabels(state.concerts, ds);
       const tags = [
         ...shows.map((a) => `<span class="tag show">${esc(a)}</span>`),
-        ...sales.map((a) => `<span class="tag sale">🎫 ${esc(a)}</span>`),
+        ...sales.filter((a) => !events.some((e) => e.artist === a && e.label === "開賣")).map((a) => `<span class="tag sale">🎫 ${esc(a)}</span>`),
       ];
-      const shown = tags.slice(0, 2).join("");
+      for (const e of events) tags.unshift(`<span class="tag ${e.label === "問卷" ? "questionnaire" : "sale"}">${esc(e.label)} ${esc(e.artist)}</span>`); const shown = tags.slice(0, 2).join("");
       const more = tags.length > 2 ? `<span class="more">＋${tags.length - 2} 場</span>` : "";
       html += `<button class="day${day.getMonth() !== month ? " other" : ""}${ds === todayStr ? " today" : ""}${ds === state.date ? " selected" : ""}" data-date="${ds}">
         <span class="num">${day.getDate()}</span>${shown}${more}</button>`;
@@ -267,3 +267,88 @@ function init() {
 }
 
 if (typeof document !== "undefined") init();
+/* 點日曆日期：右側滑出當天行程面板（演出／開賣問卷／快閃分區） */
+if (typeof document !== "undefined") {
+  let panelDate = "";
+  let panelData = { concerts: [], popups: [] };
+  document.body.insertAdjacentHTML("beforeend", `
+    <div id="dayPanelBackdrop" class="day-panel-backdrop" hidden></div>
+    <aside id="dayPanel" class="day-panel" aria-hidden="true" aria-label="當天行程">
+      <div class="day-panel-head">
+        <button type="button" id="dayPanelPrev" class="day-panel-nav" aria-label="前一天">‹</button>
+        <div class="day-panel-title"><h2 id="dayPanelTitle"></h2><p id="dayPanelSub"></p></div>
+        <button type="button" id="dayPanelNext" class="day-panel-nav" aria-label="後一天">›</button>
+        <button type="button" id="dayPanelClose" class="day-panel-nav" aria-label="關閉">✕</button>
+      </div>
+      <div id="dayPanelBody" class="day-panel-body"></div>
+    </aside>`);
+  const panelEl = (id) => document.getElementById(id);
+  const panelItem = (title, lines, link) => `<div class="day-panel-item"><div class="day-panel-item-title">${esc(title)}</div>${lines.filter(Boolean).map((l) => `<div class="day-panel-line">${esc(l)}</div>`).join("")}${link ? `<a class="day-panel-link" href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)}</a>` : ""}</div>`;
+  function renderDayPanel() {
+    const ds = panelDate;
+    if (!ds) return;
+    const d = new Date(ds + "T00:00:00");
+    panelEl("dayPanelTitle").textContent = `${ds.replaceAll("-", "/")}（${WEEK[d.getDay()]}）`;
+    const shows = panelData.concerts.filter((c) => c.date === ds);
+    const seen = new Set();
+    const ticket = [];
+    for (const c of panelData.concerts) {
+      for (const ev of c.ticketEvents || []) {
+        if (ev.date !== ds) continue;
+        const key = `${c.artist}|${ev.label}|${ev.text}`;
+        if (!seen.has(key)) { seen.add(key); ticket.push({ c, label: ev.label, text: ev.text }); }
+      }
+      if (c.saleAt && c.saleAt.slice(0, 10) === ds && !(c.ticketEvents || []).some((ev) => ev.date === ds)) {
+        ticket.push({ c, label: "開賣", text: `${c.saleAt.slice(11, 16)} 開賣` });
+      }
+    }
+    const popups = panelData.popups.filter((p) => p.startDate <= ds && ds <= p.endDate);
+    panelEl("dayPanelSub").textContent = `演出 ${shows.length}・開賣／問卷 ${ticket.length}・快閃 ${popups.length}`;
+    const section = (name, items) => items.length ? `<section class="day-panel-section"><h3>${name}</h3>${items.join("")}</section>` : "";
+    const html =
+      section("演出", shows.map((c) => panelItem(`${c.artist}${c.title ? "｜" + c.title : ""}`, [c.startTime ? `時間 ${c.startTime}` : "", [c.venue, c.city].filter(Boolean).join("・"), c.priceText, c.platform, c.saleNote], ticketLink(c)))) +
+      section("開賣／問卷", ticket.map(({ c, label, text }) => panelItem(`${label}｜${c.artist}`, [text, `演出 ${c.date.replaceAll("-", "/")}${c.startTime ? " " + c.startTime : ""}`, [c.venue, c.city].filter(Boolean).join("・"), c.platform, c.priceText], ticketLink(c)))) +
+      section("快閃店", popups.map((p) => panelItem(p.name, [`${p.startDate.replaceAll("-", "/")} – ${p.endDate.replaceAll("-", "/")}`, [p.venue, p.city].filter(Boolean).join("・"), p.highlight], p.sourceUrl ? { url: p.sourceUrl, label: "查看詳情" } : null)));
+    panelEl("dayPanelBody").innerHTML = html || `<div class="day-panel-empty">當天沒有行程</div>`;
+  }
+  function openDayPanel(ds) {
+    panelDate = ds;
+    renderDayPanel();
+    panelEl("dayPanelBackdrop").hidden = false;
+    document.body.classList.add("day-panel-open");
+    requestAnimationFrame(() => {
+      panelEl("dayPanel").classList.add("open");
+      panelEl("dayPanelBackdrop").classList.add("open");
+      panelEl("dayPanel").setAttribute("aria-hidden", "false");
+    });
+  }
+  function closeDayPanel() {
+    panelEl("dayPanel").classList.remove("open");
+    panelEl("dayPanelBackdrop").classList.remove("open");
+    panelEl("dayPanel").setAttribute("aria-hidden", "true");
+    document.body.classList.remove("day-panel-open");
+    setTimeout(() => { if (!panelEl("dayPanel").classList.contains("open")) panelEl("dayPanelBackdrop").hidden = true; }, 280);
+  }
+  function shiftPanelDay(n) {
+    const d = new Date(panelDate + "T00:00:00");
+    d.setDate(d.getDate() + n);
+    const ds = fmtDate(d);
+    const btn = document.querySelector(`#calendarGrid button[data-date="${ds}"]`);
+    if (btn) btn.click(); else { panelDate = ds; renderDayPanel(); }
+  }
+  panelEl("dayPanelClose").onclick = closeDayPanel;
+  panelEl("dayPanelBackdrop").onclick = closeDayPanel;
+  panelEl("dayPanelPrev").onclick = () => shiftPanelDay(-1);
+  panelEl("dayPanelNext").onclick = () => shiftPanelDay(1);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && panelEl("dayPanel").classList.contains("open")) closeDayPanel();
+  });
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("#calendarGrid button[data-date]");
+    if (btn) openDayPanel(btn.dataset.date);
+  });
+  loadData().then(({ data }) => {
+    panelData = { concerts: data.concerts || [], popups: data.popups || [] };
+    if (panelDate) renderDayPanel();
+  }).catch(() => {});
+}
