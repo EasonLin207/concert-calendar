@@ -333,7 +333,7 @@ if (typeof document !== "undefined") {
     const d = new Date(panelDate + "T00:00:00");
     d.setDate(d.getDate() + n);
     const ds = fmtDate(d);
-    const btn = document.querySelector(`#calendarGrid button[data-date="${ds}"]`);
+    const btn = document.querySelector(`#calendar button[data-date="${ds}"]`);
     if (btn) btn.click(); else { panelDate = ds; renderDayPanel(); }
   }
   panelEl("dayPanelClose").onclick = closeDayPanel;
@@ -344,7 +344,7 @@ if (typeof document !== "undefined") {
     if (e.key === "Escape" && panelEl("dayPanel").classList.contains("open")) closeDayPanel();
   });
   document.addEventListener("click", (e) => {
-    const btn = e.target.closest("#calendarGrid button[data-date]");
+    const btn = e.target.closest("#calendar button[data-date]");
     if (btn) openDayPanel(btn.dataset.date);
   });
   loadData().then(({ data }) => {
