@@ -1280,11 +1280,11 @@
       "date": "2027-03-20",
       "platform": "拓元售票系統",
       "priceText": "NT$1,280–5,280",
-      "saleAt": null,
+      "saleAt": "2027-01-15 12:00",
       "sourceUrl": "https://taiwanplays.com/guides/taiwan-concerts",
       "startTime": null,
       "ticketUrl": "https://tixcraft.com/activity/detail/27_mj116",
-      "title": "頑童MJ116 OGS台北大巨蛋演唱會",
+      "title": "頑童MJ116 OGS台北大巨蛋演唱會", "saleNote": "購票階段：1/15 12:00-18:00 Richart卡友優先；1/16 11:00 本色會員優先（須於1/4-1/8填問卷）；1/16 13:30 所有本色會員。全場僅限本色會員。", "ticketEvents": [{"date": "2027-01-04", "label": "問卷", "text": "1/4-1/8 填問卷（1/16 11:00 本色會員優先購票資格）"}, {"date": "2027-01-08", "label": "問卷", "text": "問卷截止：1/4-1/8 填問卷（1/16 11:00 本色會員優先購票資格）"}, {"date": "2027-01-15", "label": "開賣", "text": "12:00-18:00 Richart卡友優先購票"}, {"date": "2027-01-16", "label": "開賣", "text": "11:00 本色會員優先（須於1/4-1/8填問卷）；13:30 所有本色會員。全場僅限本色會員。"}],
       "venue": "台北大巨蛋"
     },
     {
@@ -1306,11 +1306,11 @@
       "date": "2027-03-21",
       "platform": "拓元售票系統",
       "priceText": "NT$1,280–5,280",
-      "saleAt": null,
+      "saleAt": "2027-01-15 12:00",
       "sourceUrl": "https://taiwanplays.com/guides/taiwan-concerts",
       "startTime": null,
       "ticketUrl": "https://tixcraft.com/activity/detail/27_mj116",
-      "title": "頑童MJ116 OGS台北大巨蛋演唱會",
+      "title": "頑童MJ116 OGS台北大巨蛋演唱會", "saleNote": "購票階段：1/15 12:00-18:00 Richart卡友優先；1/16 11:00 本色會員優先（須於1/4-1/8填問卷）；1/16 13:30 所有本色會員。全場僅限本色會員。", "ticketEvents": [{"date": "2027-01-04", "label": "問卷", "text": "1/4-1/8 填問卷（1/16 11:00 本色會員優先購票資格）"}, {"date": "2027-01-08", "label": "問卷", "text": "問卷截止：1/4-1/8 填問卷（1/16 11:00 本色會員優先購票資格）"}, {"date": "2027-01-15", "label": "開賣", "text": "12:00-18:00 Richart卡友優先購票"}, {"date": "2027-01-16", "label": "開賣", "text": "11:00 本色會員優先（須於1/4-1/8填問卷）；13:30 所有本色會員。全場僅限本色會員。"}],
       "venue": "台北大巨蛋"
     },
     {
