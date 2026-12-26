@@ -1,19 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "藝聲",
-      "city": "桃園",
-      "date": "2026-12-25",
-      "platform": "KKTIX",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://farglorycreative.kktix.cc/events/ef5s9gh",
-      "title": "藝聲演唱會",
-      "venue": "國立體育大學綜合體育館"
-    },
-    {
       "artist": "Mr.Children",
       "city": "台北",
       "date": "2026-12-26",
@@ -1648,10 +1635,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-25T08:02:23.196Z",
+    "lastCheckedAt": "2026-12-26T07:46:44.508Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "06ab4115f2545c789b01fb5f216063b4b18971c269b9382ae94243462701ca3b"
+    "sourceHash": "2ca19f1eb7a0b5f8cf61414a0e67289752d372e5bb404b0095b44b6cf657045a"
   },
   "popups": [
     {
