@@ -1,84 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "Mr.Children",
-      "city": "台北",
-      "date": "2026-12-27",
-      "platform": "Ticket Plus遠大售票系統",
-      "priceText": "NT$800–7,000",
-      "saleAt": "2026-11-14 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "16:00",
-      "ticketUrl": "https://ticketplus.com.tw/activity/89a002cbf38b2110c7bbf94e788af178",
-      "title": "Mr.Children Tour 2026 “Saturday in the park” 台北公演",
-      "venue": "台北小巨蛋"
-    },
-    {
-      "artist": "PENTAGON",
-      "city": "台北",
-      "date": "2026-12-27",
-      "platform": null,
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://ticketplus.com.tw/activity/255bd437d619ab3facb771b7689bec4c",
-      "title": "PENTAGON演唱會",
-      "venue": "LEGACY TERA"
-    },
-    {
-      "artist": "南優賢",
-      "city": "台北",
-      "date": "2026-12-27",
-      "platform": null,
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": null,
-      "title": "南優賢演唱會",
-      "venue": "TICC台北國際會議中心"
-    },
-    {
-      "artist": "米津玄師",
-      "city": "台北",
-      "date": "2026-12-27",
-      "platform": "Ticket Plus遠大售票系統",
-      "priceText": "NT$1,800–5,980",
-      "saleAt": "2026-11-19 12:00",
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": "18:00",
-      "ticketUrl": "https://ticketplus.com.tw/activity/73ed24f36dd62ca2b67a8b266c23df7f",
-      "title": "米津玄師「2026-2027 WORLD TOUR / GHOST」",
-      "venue": "台北大巨蛋"
-    },
-    {
-      "artist": "蔡義德",
-      "city": "台中",
-      "date": "2026-12-27",
-      "platform": null,
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://www.businessweekly.com.tw/style/blog/3019879",
-      "startTime": null,
-      "ticketUrl": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
-      "title": "蔡義德演唱會",
-      "venue": "中興大學惠蓀堂"
-    },
-    {
-      "artist": "鄭宜農",
-      "city": "高雄",
-      "date": "2026-12-27",
-      "platform": "KKTIX",
-      "priceText": null,
-      "saleAt": null,
-      "sourceUrl": "https://star.ettoday.net/news/3086393",
-      "startTime": "18:00",
-      "ticketUrl": "https://walkingmusic.kktix.cc/events/9be3aedc",
-      "title": "2026鄭宜農Enno Cheng《缺與圓之後 Inter-Phases》高雄演唱會",
-      "venue": "LIVE WAREHOUSE"
-    },
-    {
       "artist": "宇宙人",
       "city": "高雄",
       "date": "2027-01-01",
@@ -1570,10 +1492,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-27T07:43:58.572Z",
+    "lastCheckedAt": "2026-12-28T08:48:47.059Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "1fb328c23114c0db2f487a3e121d9a44b54734f9fd61d2d4309b8dd7ffd34b57"
+    "sourceHash": "56b092ba3fd83629bc54f870d128b7651d8e7f983b39f35e2cebc3c3d3adba7b"
   },
   "popups": [
     {
@@ -1602,24 +1524,6 @@
       "sourceUrl": "https://woman.udn.com/woman/story/123162/9913609",
       "startDate": "2026-12-01",
       "venue": "板橋大遠百 9樓威尼斯廣場"
-    },
-    {
-      "city": "新北",
-      "endDate": "2026-12-27",
-      "highlight": "現場有人氣寶可夢迎接粉絲，並設置動畫回憶牆。",
-      "name": "《寶可夢》30週年主題快閃店（林口三井Outlet）",
-      "sourceUrl": "https://woman.udn.com/woman/story/123162/9913609",
-      "startDate": "2026-12-02",
-      "venue": "林口三井Outlet I館1樓室內區六角廣場"
-    },
-    {
-      "city": "台北",
-      "endDate": "2026-12-27",
-      "highlight": null,
-      "name": "《鏈鋸人－蕾潔篇》POP UP SHOP",
-      "sourceUrl": "https://www.shinygoods.tw/2026-december-popup-store-guide",
-      "startDate": "2026-12-10",
-      "venue": "誠品R79中山地下書街第三廣場"
     },
     {
       "city": "台北",
