@@ -1492,10 +1492,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2026-12-30T08:32:27.992Z",
+    "lastCheckedAt": "2026-12-31T08:33:02.451Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "066e79d452f9d0d3e99e95ff84b074e0f89232dad3053820cafe12b11b76f618"
+    "sourceHash": "99978fbf76c2e9542847a3a9af5add8a9334c36379293d7711a27c6d46a0deda"
   },
   "popups": [
     {
