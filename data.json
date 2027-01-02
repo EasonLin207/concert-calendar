@@ -1,19 +1,6 @@
 {
   "concerts": [
     {
-      "artist": "宇宙人",
-      "city": "高雄",
-      "date": "2027-01-01",
-      "platform": "拓元",
-      "priceText": "NT$2,100 / NT$1,050（身障席）",
-      "saleAt": null,
-      "sourceUrl": "https://news.tvbs.com.tw/entertainment/music/4043515",
-      "startTime": null,
-      "ticketUrl": "https://tixcraft.com/activity/detail/26_cosmos",
-      "title": "宇宙人《Dear You》Live Tour",
-      "venue": "LIVE WAREHOUSE"
-    },
-    {
       "artist": "NCT 127",
       "city": "台北",
       "date": "2027-01-02",
@@ -1492,10 +1479,10 @@
   ],
   "meta": {
     "asOf": "2026-12-18",
-    "lastCheckedAt": "2027-01-01T08:52:52.427Z",
+    "lastCheckedAt": "2027-01-02T08:25:59.910Z",
     "note": "來源頁面已變更，場次清單可能不是最新，請重新整理 data.json（見 README）。",
     "source": "seed",
-    "sourceHash": "2af7c7e4bb84c8cca62df37a26bcd931f3f35aa5b4c6e48ed28b12d432d9bb2a"
+    "sourceHash": "86f0271f75b6a1a9da74f13bb0a48b17b8c3bdd043c122be4666ac8f195e4b5a"
   },
   "popups": [
     {
